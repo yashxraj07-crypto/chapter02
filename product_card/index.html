@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Running Shoes - Product Card</title>
+</head>
+
+<body>
+
+    <main>
+        <article class="product-card">
+
+            <figure class="product-image">
+                <p><strong><mark>SALE &ndash; 38% OFF</mark></strong></p>
+                <img src="https://i.pinimg.com/736x/88/aa/7a/88aa7af8922ead4c158dc0394c95b11a.jpg" alt="Red athletic Nike running shoe side view" width="300" height="400">
+                <figcaption>Premium Sports Shoes &mdash; Crimson Red Edition</figcaption>
+            </figure>
+
+            <section class="product-details">
+                <header>
+                    <p><small>Brand: Nike &bull; Category: Running</small></p>
+                    <h1>Running Shoes</h1>
+                </header>
+
+                <p class="price">
+                    <strong><sup>&#8377;</sup>2,499</strong>
+                    <del><sup>&#8377;</sup>3,999</del>
+                    <ins><em>(You save &#8377;1,500)</em></ins>
+                </p>
+
+                <p class="rating" aria-label="Rated 4.5 out of 5 stars">
+                    <span>&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                    <strong>4.5 / 5</strong>
+                    <small>(128 customer reviews)</small>
+                </p>
+
+                <p class="availability">
+                    Status: <strong>In Stock</strong> &mdash; Ready to ship
+                </p>
+
+                <p class="description">
+                    Comfortable, lightweight, and stylish running shoes designed for everyday training, jogging, and casual wear. Features breathable mesh fabric and a cushioned sole for lasting support.
+                </p>
+
+                <form action="#" method="post">
+                    <p>
+                        <label for="shoe-size"><strong>Select Size (UK):</strong></label>
+                        <select id="shoe-size" name="size" required>
+                            <option value="">-- Choose Size --</option>
+                            <option value="6">UK 6</option>
+                            <option value="7">UK 7</option>
+                            <option value="8" selected>UK 8</option>
+                            <option value="9">UK 9</option>
+                            <option value="10">UK 10</option>
+                            <option value="11">UK 11</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="shoe-color"><strong>Color:</strong></label>
+                        <select id="shoe-color" name="color">
+                            <option value="red" selected>Crimson Red</option>
+                            <option value="black">Stealth Black</option>
+                            <option value="white">Classic White</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="quantity"><strong>Quantity:</strong></label>
+                        <input type="number" id="quantity" name="quantity" value="1" min="1" max="5">
+                    </p>
+
+                    <p>
+                        <button type="submit">Buy Now</button>
+                        <button type="button">Add to Cart</button>
+                        <button type="button">&#9825; Wishlist</button>
+                    </p>
+                </form>
+
+                <hr>
+
+                <details>
+                    <summary><strong>Product Specifications &amp; Details</strong></summary>
+                    <ul>
+                        <li><strong>Upper Material:</strong> Breathable synthetic mesh</li>
+                        <li><strong>Sole Material:</strong> Durable cushioned rubber</li>
+                        <li><strong>Closure:</strong> Lace-up</li>
+                        <li><strong>Ideal For:</strong> Running, gym, and daily wear</li>
+                        <li><strong>Care Instructions:</strong> Wipe with a clean, dry cloth</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary><strong>Delivery &amp; Returns</strong></summary>
+                    <p>
+                        <small>
+                            Free standard delivery on orders above &#8377;999. Easy 10-day return and size exchange policy. Cash on delivery available.
+                        </small>
+                    </p>
+                </details>
+
+            </section>
+
+        </article>
+    </main>
+
+</body>
+
+</html>
